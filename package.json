@@ -9,8 +9,5 @@
   },
   "keywords": ["og", "opengraph", "metadata", "api", "link-preview"],
   "author": "boop-TAO",
-  "license": "MIT",
-  "dependencies": {
-    "cheerio": "^1.0.0"
-  }
+  "license": "MIT"
 }
